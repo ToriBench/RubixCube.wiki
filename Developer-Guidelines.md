@@ -55,3 +55,6 @@ Each entity in the application should reside in its own class and each class sho
 
 ### CSS
  - Use `display: flex` to make the application appropriately repsonsive.
+
+### Formatting
+- Use the Prettier formatter and make sure to format your code before you push.
