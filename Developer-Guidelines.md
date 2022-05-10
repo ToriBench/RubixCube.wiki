@@ -39,8 +39,8 @@ Each entity in the application should reside in its own class and each class sho
 
 | Component | Convention | Example |
 | --- | --- | --- |
-| Local Variables | Camel Case | let rubixCube = null |
-| Global Variables | All caps | const ROTATIONS = [] |
+| Variables | Camel Case | let rubixCube = null |
+| Global Const Variables | All caps | const ROTATIONS = [] |
 | Classes | Pascal Case | class Cube extends Game {} |
 | Private Properties | _Camel Case | this._id = id |
 | Public Properties | Camel Case | this.name = name |
